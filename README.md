@@ -1,119 +1,154 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="200"/>
+<div align="center">
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Coding Animation" />
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=4000&pause=1000&color=F8FAFC&center=true&vCenter=true&width=650&height=50&lines=DINIDU+MALEESHA" alt="Dinidu Maleesha" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=30&lines=FULL+STACK+%26+MOBILE+SOFTWARE+ENGINEER;ANDROID+%7C+FLUTTER+%7C+LARAVEL+%7C+AI+SYSTEMS" alt="Role Animation" />
+
+<br/>
+
+<p>
+  <a href="https://dinidu.me"><img src="https://img.shields.io/badge/PORTFOLIO-090D16?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://cyvexit.com"><img src="https://img.shields.io/badge/CYVEXIT-090D16?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Cyvexit" /></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LINKEDIN-090D16?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="YOUR_PLAY_CONSOLE_DEVELOPER_URL"><img src="https://img.shields.io/badge/GOOGLE_PLAY-090D16?style=for-the-badge&logo=googleplay&logoColor=38BDF8" alt="Google Play" /></a>
+  <a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/CONTACT-090D16?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
 </p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&duration=4000&pause=1000&color=00FF9D&center=true&vCenter=true&width=800&height=80&lines=👋+Hello+World!+I'm+Dinidu+Maleesha;💻+Passionate+IT+Student+@+ICBT+Campus;📱+Mobile+App+Developer+Enthusiast;🚀+Building+The+Future+With+Code" />
 </div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=Profile%20views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/dinidumaleezha?label=Followers" />
-  <img src="https://img.shields.io/github/stars/dinidumaleezha?label=Stars" />
-</p>
+<br/>
 
 ---
 
-## 🚀 About Me
+### `01 // IDENTITY & MILESTONES`
 
-I'm **Dinidu Maleesha**, an enthusiastic IT undergraduate at **ICBT Campus** with a strong interest in **mobile app development** and **emerging technologies**. I enjoy transforming ideas into real-world applications through clean and efficient code.
-
-* 🌱 Currently learning **Advanced Coding Concepts**
-* 🧑‍🎓 Undergraduate at **ICBT Campus**
-* 💬 Ask me about **Java & Mobile App Development**
-* 📫 Email: **[maleezha1975@gmail.com](mailto:maleezha1975@gmail.com)**
-* ⚡ Fun fact: I love exploring new tech trends and building apps
-
----
-
-## 📊 GitHub Statistics
-
-<table align="center">
+<table>
   <tr>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=dinidumaleezha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8FFF&icon_color=9D8FFF" width="100%" />
+    <td width="50%" valign="top">
+      <strong>Director & Lead Software Engineer · Cyvexit</strong><br/>
+      Leading end-to-end software architecture, custom enterprise platforms, and scalable digital solutions at <a href="https://cyvexit.com">cyvexit.com</a>.
     </td>
-    <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinidumaleezha&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8FFF" width="100%" />
+    <td width="50%" valign="top">
+      <strong>Founder & App Publisher · BOOM Studio</strong><br/>
+      Independent mobile studio scaling consumer apps across Google Play (since 2022) and the Apple App Store, surpassing 1,000,000+ global downloads.
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=dinidumaleezha&theme=tokyonight&hide_border=true&background=0D1117&stroke=9D8FFF&ring=9D8FFF&fire=9D8FFF" width="100%" />
+    <td width="50%" valign="top">
+      <strong>Industry & Academic Foundation</strong><br/>
+      Former Software Developer Intern at EPICX Lanka Holdings. BSc (Hons) IT Undergraduate and HND in Computing & Software Engineering graduate at ICBT Campus.
+    </td>
+    <td width="50%" valign="top">
+      <strong>System Architecture & UI Engineering</strong><br/>
+      Crafting minimalist, high-contrast user interfaces paired with decoupled Laravel/FastAPI backends, Linux VPS pipelines, and edge cloud storage.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `02 // PRODUCTION ECOSYSTEMS`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>BOOM Music: Reels & Photos</h4>
+      <p><code>Flagship Social & Streaming Platform</code></p>
+      <p>Cross-platform short-video and audio streaming ecosystem for Android and iOS. Engineered with a high-throughput decoupled API, custom recommendation feed engine, global edge media delivery, and automated real-time content moderation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/Mobile_Architecture-0F172A?style=flat-square&logo=android&logoColor=38BDF8" alt="Mobile Architecture" />
+        <img src="https://img.shields.io/badge/AI_Moderation-0F172A?style=flat-square&logo=onnx&logoColor=38BDF8" alt="AI Moderation" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Cap Template & Cap Template Pro</h4>
+      <p><code>1,000,000+ Installs · Video Discovery Suite</code></p>
+      <p>Dual-architecture mobile suite featuring a native Android application and a cross-platform iOS/Android edition. Synchronized via a centralized cloud backend with automated media indexing and real-time content delivery.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=38BDF8" alt="Java" />
+        <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+        <img src="https://img.shields.io/badge/SQL_Data-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="SQL Data" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Divoro Travels Platform</h4>
+      <p><code>Enterprise Travel & AI Copilot System</code></p>
+      <p>End-to-end travel agency management platform, automated tour itinerary builder, and dynamic tariff engine integrated with a custom Model Context Protocol (MCP) AI assistant.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React" />
+        <img src="https://img.shields.io/badge/REST_API-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8" alt="REST API" />
+        <img src="https://img.shields.io/badge/MCP_AI-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8" alt="MCP AI" />
+        <img src="https://img.shields.io/badge/Relational_DB-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="Relational DB" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Mediagedara POS & Web Platform</h4>
+      <p><code>Cloud Point-of-Sale & Ticketing Suite</code></p>
+      <p>Cloud-based Point-of-Sale, inventory, and service job-ticketing platform deployed alongside a high-speed digital portal, built for real-time retail operations and automated billing workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Full_Stack_Web-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="Full Stack Web" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/POS_Engine-0F172A?style=flat-square&logo=stripe&logoColor=38BDF8" alt="POS Engine" />
+        <img src="https://img.shields.io/badge/Cloud_DB-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8" alt="Cloud DB" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### `03 // CORE STACK & INFRASTRUCTURE`
+
+<table width="100%">
+  <tr>
+    <td width="24%"><strong>Languages</strong></td>
+    <td width="76%">
+      <img src="https://skillicons.dev/icons?i=java,kotlin,dart,php,python,js,ts,cpp,c&theme=dark" alt="Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Mobile & Frontend</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=flutter,androidstudio,react,vite,tailwind,html,css&theme=dark" alt="Mobile and Frontend" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend & Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,mysql,sqlite,firebase&theme=dark" alt="Backend and Data" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>DevOps & Design</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=linux,nginx,cloudflare,git,github,vscode,figma,ps&theme=dark" alt="DevOps and Design" />
     </td>
   </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
-
-### 💻 Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=java\&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge\&logo=kotlin\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-
-### 🌐 Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge\&logo=microsoft-sql-server\&logoColor=white)
-
-### 🧰 Tools & Platforms
-
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge\&logo=android-studio\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge\&logo=adobephotoshop\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
-
-### 📚 Currently Learning
-
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
-
----
-
-## 📫 Connect With Me
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/dinidumaleesha)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)](https://wa.me/+94765849851)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)](https://www.youtube.com/@dinidu_maleesha)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/dinidumaleezha)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:maleezha1975@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/dinidumaleezha)
+<p>
+  <a href="https://github.com/dinidumaleezha"><img src="https://img.shields.io/badge/GITHUB-090D16?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+  <a href="https://wa.me/94765849851"><img src="https://img.shields.io/badge/WHATSAPP-090D16?style=for-the-badge&logo=whatsapp&logoColor=38BDF8" alt="WhatsApp" /></a>
+  <a href="mailto:maleezha1975@gmail.com"><img src="https://img.shields.io/badge/EMAIL-090D16?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+</p>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=dinidumaleezha&label=PROFILE+VIEWS&color=090D16&style=flat-square" alt="Profile views" />
 
 </div>
 
----
-
-<div align="center">
-
-### 🙏 Thanks for Visiting My Profile!
-
-![Footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)
-
-<i>⭐ Feel free to star my repositories if you find them useful</i><br/> <i>👥 Follow me for updates on my coding journey</i>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Made%20with-%E2%9D%A4-red" />
-<img src="https://img.shields.io/badge/Updated-2025-green" />
-
-</div>
 
